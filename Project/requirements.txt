@@ -1,0 +1,32 @@
+# ────────────────────────────────────────────────────────────────────────────
+# HORIZON — AI Operating System Assistant
+# Dependencies for Horizon Core, Vision Engine, and Internet Access
+# ────────────────────────────────────────────────────────────────────────────
+
+# ── AI & Models
+ollama>=0.1.8
+
+# ── Voice & Audio
+pyttsx3>=2.90
+sounddevice>=0.4.6
+SpeechRecognition>=3.10.0
+# Note: pyttsx3 on Windows uses SAPI5 (built-in), no extra deps needed.
+# Note: sounddevice requires PortAudio (included with most pip wheels)
+
+# ── Vision & UI Automation
+pyautogui>=0.9.54
+pywinauto>=0.6.8
+Pillow>=10.3.0
+opencv-python>=4.9.0.80
+pytesseract>=0.3.10
+numpy>=1.26.4
+thefuzz>=0.20.0
+python-Levenshtein>=0.25.1
+
+# ── Internet & Web
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+duckduckgo_search>=5.3.0
+
+# ── Math & Utilities
+scipy>=1.12.0
